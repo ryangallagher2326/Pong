@@ -1,0 +1,1 @@
+"*.class .idea/ .vscode/ *.iml .project .classpath .settings/ .DS_store Thumbs.db out/ bin/" 
